@@ -270,6 +270,9 @@ include:
     - sensor.backup_battery_voltage
     - sensor.backup_solar_controller_device_temperature
     - sensor.backup_solar_controller_generated_energy_today
+    - sensor.backup_solar_controller_battery_current
+    - sensor.backup_solar_controller_battery_power
+    - sensor.backup_solar_controller_battery_voltage
     - sensor.backup_solar_controller_pv_current
     - sensor.backup_solar_controller_pv_power
     - sensor.backup_solar_controller_pv_voltage
@@ -287,6 +290,57 @@ include:
     - sensor.backup_inverter_output_voltage
     - sensor.backup_climate_humidity
     - sensor.backup_climate_temperature
+    - sensor.laundry_room_sub1_emonhub_current_ckt11
+    - sensor.laundry_room_sub1_emonhub_active_power_ckt11
+    - sensor.laundry_room_sub1_emonhub_apparent_power_ckt11
+    - sensor.laundry_room_sub1_emonhub_energy_import_ckt11
+    - sensor.laundry_room_sub1_emonhub_current_ckt12
+    - sensor.laundry_room_sub1_emonhub_active_power_ckt12
+    - sensor.laundry_room_sub1_emonhub_apparent_power_ckt12
+    - sensor.laundry_room_sub1_emonhub_energy_import_ckt12
+    - sensor.laundry_room_sub1_emonhub_current_ckt13
+    - sensor.laundry_room_sub1_emonhub_active_power_ckt13
+    - sensor.laundry_room_sub1_emonhub_apparent_power_ckt13
+    - sensor.laundry_room_sub1_emonhub_energy_import_ckt13
+    - sensor.laundry_room_sub1_emonhub_current_ckt14
+    - sensor.laundry_room_sub1_emonhub_active_power_ckt14
+    - sensor.laundry_room_sub1_emonhub_apparent_power_ckt14
+    - sensor.laundry_room_sub1_emonhub_energy_import_ckt14
+    - sensor.laundry_room_sub1_emonhub_current_ckt15
+    - sensor.laundry_room_sub1_emonhub_active_power_ckt15
+    - sensor.laundry_room_sub1_emonhub_apparent_power_ckt15
+    - sensor.laundry_room_sub1_emonhub_energy_import_ckt15
+    - sensor.laundry_room_sub1_emonhub_current_ckt16
+    - sensor.laundry_room_sub1_emonhub_active_power_ckt16
+    - sensor.laundry_room_sub1_emonhub_apparent_power_ckt16
+    - sensor.laundry_room_sub1_emonhub_energy_import_ckt16
+    - sensor.laundry_room_sub1_emonhub_current_ckt17
+    - sensor.laundry_room_sub1_emonhub_active_power_ckt17
+    - sensor.laundry_room_sub1_emonhub_apparent_power_ckt17
+    - sensor.laundry_room_sub1_emonhub_energy_import_ckt17
+    - sensor.laundry_room_sub1_emonhub_current_ckt18
+    - sensor.laundry_room_sub1_emonhub_active_power_ckt18
+    - sensor.laundry_room_sub1_emonhub_apparent_power_ckt18
+    - sensor.laundry_room_sub1_emonhub_energy_import_ckt18
+    - sensor.laundry_room_sub1_emonhub_current_ckt19
+    - sensor.laundry_room_sub1_emonhub_active_power_ckt19
+    - sensor.laundry_room_sub1_emonhub_apparent_power_ckt19
+    - sensor.laundry_room_sub1_emonhub_energy_import_ckt19
+    - sensor.laundry_room_sub1_emonhub_current_ckt20
+    - sensor.laundry_room_sub1_emonhub_active_power_ckt20
+    - sensor.laundry_room_sub1_emonhub_apparent_power_ckt20
+    - sensor.laundry_room_sub1_emonhub_energy_import_ckt20
+    - sensor.laundry_room_sub1_emonhub_apparent_power
+    - sensor.laundry_room_sub1_emonhub_active_power
+    - sensor.laundry_room_sub1_emonhub_energy_usage
+    - sensor.office_desk_outlet_active_current
+    - sensor.office_desk_outlet_energy
+    - sensor.office_desk_outlet_power
+    - sensor.office_desk_outlet_voltage
+    - sensor.office_window_outlet_active_current
+    - sensor.office_window_outlet_energy
+    - sensor.office_window_outlet_power
+    - sensor.office_window_outlet_voltage
     # lakefront sensors
     - sensor.lakefront_relay_and_climate_humidity
     - sensor.lakefront_relay_and_climate_temperature
