@@ -113,7 +113,7 @@ include:
     - sensor.furnace_gas_flow
     - sensor.furnace_gas_used
     - sensor.furnace_gas_used_cost
-    - sensor.utility_room_furnace_outlet_active_current
+    - sensor.utility_room_furnace_outlet_current
     - sensor.utility_room_furnace_outlet_energy
     - sensor.utility_room_furnace_outlet_power
     - sensor.utility_room_furnace_outlet_voltage
@@ -361,6 +361,7 @@ include:
     - switch.irrigation_control_front_yard
     - switch.front_outdoor_xmas_lights
     - switch.hot_water_recirc_control_relay
+    - switch.backup_storm_ready
     # utility meter
     - utility_meter.dte_energy_used_hourly
     # weather
