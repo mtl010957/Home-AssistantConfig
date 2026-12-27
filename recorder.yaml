@@ -30,6 +30,7 @@ include:
     - binary_sensor.office_presence_occupancy
     - binary_sensor.guest_room_presence_occupancy
     - binary_sensor.backup_battery_charging
+    - binary_sensor.backup_battery_problem
     # climate
     - climate.living_room_thermostat
     - climate.house_fan_thermostat
@@ -268,6 +269,8 @@ include:
     - sensor.backup_battery_stored_energy
     - sensor.backup_battery_temperature
     - sensor.backup_battery_voltage
+    - sensor.backup_battery_delta_cell_voltage
+    - sensor.backup_battery_highest_cell_voltage
     - sensor.backup_solar_controller_device_temperature
     - sensor.backup_solar_controller_generated_energy_today
     - sensor.backup_solar_controller_battery_current
